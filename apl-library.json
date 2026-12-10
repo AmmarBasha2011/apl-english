@@ -3,7 +3,7 @@
  "package": "english",
  "version": "1.0.0",
  "title": "مكتبة english للغة APL",
- "description": "مكتبة english للغة APL. كلمات عربية للغة APL تلف حزمة english.",
+ "description": "أدوات لمعالجة اللغة الإنجليزية بأسماء عربية: حالة الأحرف وتقسيم الكلمات.",
  "entry": "english_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
